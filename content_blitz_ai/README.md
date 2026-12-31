@@ -656,3 +656,10 @@ Local deployment removes the need for paid hosting, but API calls can still be b
 ## License
 
 No license is asserted here. Refer to the repository's applicable license terms, if provided.
+
+
+## Additional Documentation
+
+- [System Architecture](docs/ARCHITECTURE.md)
+- [Deployment Guide](docs/DEPLOYMENT.md)
+
