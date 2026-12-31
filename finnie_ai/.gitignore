@@ -1,33 +1,55 @@
-# Python
-__pycache__/
-*.pyc
 
-# Env
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables and secrets
 .env
+.env.*
+!.env.example
 
 # Virtual environments
-finn_env/
+.venv/
 venv/
-*/finn_env/
+env/
+finn_env/
 yf_env/
-*/yf_env/
 
-# Chroma DB (VERY IMPORTANT)
+# ChromaDB
 chroma_fin_db/
-*/chroma_fin_db/
 
-# Data
+# Local data and datasets
 data/
-*/data/
 dataset/
+datasets/
 
-# OS
-.DS_Store
-Thumbs.db
-
-# Databases
+# Local databases
 *.db
 *.sqlite
+*.sqlite3
 
-# Streamlit
-.streamlit/
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Streamlit secrets
+.streamlit/secrets.toml
+
+# Logs
+*.log
+logs/
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# IDE configurations
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
